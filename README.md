@@ -190,7 +190,7 @@ Este módulo administra todos los productos y recursos disponibles para renta.
 # 📂 Estructura del proyecto
 
 ```bash
-tamasha-event-rental-system/
+PlataformaWebRentaAdministracionEventos/
 │
 ├── admin/                    # Panel administrativo
 ├── customer/                 # Módulo cliente
@@ -224,7 +224,7 @@ tamasha-event-rental-system/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/isairey/tamasha-event-rental-system.git
+git clone https://github.com/isairey/PlataformaWebRentaAdministracionEventos.git
 ```
 
 ---
@@ -234,7 +234,7 @@ git clone https://github.com/isairey/tamasha-event-rental-system.git
 Copiar proyecto hacia:
 
 ```bash
-xampp/htdocs/tamasha-event-rental-system/
+xampp/htdocs/PlataformaWebRentaAdministracionEventos/
 ```
 
 ---
@@ -283,7 +283,7 @@ define('DB_NAME','tamasha_event_rental');
 Abrir:
 
 ```bash
-http://localhost/tamasha-event-rental-system/
+http://localhost/PlataformaWebRentaAdministracionEventos/
 ```
 
 ---
@@ -317,33 +317,7 @@ http://localhost/tamasha-event-rental-system/
 
 ---
 
-# 📸 Vista previa
 
-## 🖥️ Interfaces del sistema
-
-<div align="center">
-
-### 🎭 Página principal
-![Home](https://dummyimage.com/1200x600/880E4F/ffffff&text=Tamasha+Event+Rental)
-
-### 📅 Sistema de reservaciones
-![Reservations](https://dummyimage.com/1200x600/AD1457/ffffff&text=Reservations+System)
-
-### 🪑 Gestión de inventario
-![Inventory](https://dummyimage.com/1200x600/C2185B/ffffff&text=Inventory+Management)
-
-### 👥 Gestión de clientes
-![Customers](https://dummyimage.com/1200x600/D81B60/ffffff&text=Customer+Management)
-
-### 📊 Dashboard administrativo
-![Dashboard](https://dummyimage.com/1200x600/880E4F/ffffff&text=Admin+Dashboard)
-
-### 🎉 Gestión de eventos
-![Events](https://dummyimage.com/1200x600/AD1457/ffffff&text=Event+Management)
-
-</div>
-
----
 
 # 🧠 Objetivos del proyecto
 
